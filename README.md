@@ -18,7 +18,7 @@ Editor gambar 2D serbaguna untuk pixel art, ikon, sprite, sketsa, dan template.
 ## Kontak
 
 - Email: kalandraxikyy@gmail.com
-- Discord: [Profil Discord](https://discord.com/users/1219259103939924061)
+- Discord: [developer_kalandra](https://discord.com/users/1219259103939924061)
 - TikTok: [@taruna_akmil24](https://www.tiktok.com/@taruna_akmil24)
 
 © 2026 Pikanvas. Hak cipta dilindungi.
